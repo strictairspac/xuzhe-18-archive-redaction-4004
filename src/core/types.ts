@@ -13,4 +13,22 @@ export type Parameters = Record<string, InputValue>
 export type Role = 'operator' | 'reviewer' | 'reader'
 export type Snapshot = { id: string; at: string; scenario: string; parameters: Parameters; inputs: string[]; result: Result }
 export type Handoff = { runId: string; at: string; note: string }
-export type State = { items: Item[]; runs: Snapshot[]; handoffs: Handoff[]; role: Role }
+
+export type LoanVolume = '甲卷' | '乙卷'
+export type LoanStatus = 'pending' | 'granted' | 'waitlisted' | 'cancelled'
+export type LoanRequest = {
+  id: string
+  venue: string
+  volumes: LoanVolume[]
+  set: boolean
+  start: string
+  end: string
+  submittedAt: string
+  status: LoanStatus
+  assigned: LoanVolume[]
+  reason: string
+}
+export type LoanAction = { ok: boolean; message: string }
+export type LoanDraft = { venue: string; volumes: LoanVolume[]; start: string; end: string }
+
+export type State = { items: Item[]; runs: Snapshot[]; handoffs: Handoff[]; loans: LoanRequest[]; role: Role }

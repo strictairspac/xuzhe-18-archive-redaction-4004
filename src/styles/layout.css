@@ -75,3 +75,21 @@ html[data-industry="3"] .hero-figure { background: color-mix(in oklch, var(--acc
   .filters { grid-template-columns: 1fr 1fr; }
   .filters small { grid-column: 1 / -1; }
 }
+.loan-board { margin-top: 20px; }
+.loan-head { display: flex; justify-content: space-between; align-items: start; gap: 18px; flex-wrap: wrap; margin-bottom: 14px; }
+.loan-head p { margin-bottom: 0; max-width: 62ch; }
+.loan-inventory { display: flex; gap: 7px; flex-wrap: wrap; }
+.loan-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.loan-actions small { max-width: 52ch; }
+.loan-note { margin: 0 0 12px; font-size: 14px; color: var(--good); }
+.loan-table { margin-bottom: 20px; }
+.loan-table th, .loan-table td { white-space: normal; vertical-align: top; }
+.loan-reason { min-width: 220px; max-width: 420px; white-space: normal; }
+.loan-form-grid { display: grid; gap: 12px; grid-template-columns: 1.4fr 1fr 1fr; }
+.loan-volumes { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 9px 12px; border: 1px solid var(--line); background: var(--bg); margin: 12px 0; }
+.loan-volumes legend { font-weight: 600; font-size: 14px; padding-inline: 5px; }
+.loan-volumes label { display: flex; align-items: center; gap: 6px; font-size: 14px; }
+@media (max-width: 720px) {
+  .loan-form-grid { grid-template-columns: 1fr; }
+  .loan-reason { min-width: 160px; }
+}
